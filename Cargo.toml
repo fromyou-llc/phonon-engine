@@ -1,9 +1,14 @@
 [package]
 name = "stella-phonon"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
-license = "MIT"
+authors = ["FROMYOU, LLC"]
+description = "Pure-Rust CPU inference engine for the Phonon-2.5 speech recognition model (Parakeet-TDT 0.6B v3, five-value), with lossless SPHN1/SPHN2 model containers"
+readme = "README.md"
+keywords = ["speech-recognition", "asr", "parakeet", "simd", "dictation"]
+categories = ["multimedia::audio", "science"]
 publish = false
+# License: not chosen yet (see README, "Licence").
 
 [lib]
 name = "stella_phonon"

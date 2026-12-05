@@ -1,0 +1,4 @@
+/target
+*.sphn
+/models/
+/results/

@@ -1,0 +1,52 @@
+phonon-engine (stella-phonon)
+Copyright 2026 FROMYOU, LLC
+
+The engine source code in this repository was written by FROMYOU, LLC. Its licence has not
+been chosen yet; see README.md, "Licence".
+
+================================================================================
+MODEL: Phonon-2.5 (not included in this repository)
+================================================================================
+
+The engine runs the Phonon-2.5 speech recognition model by Fermion Research:
+
+    https://huggingface.co/FermionResearch/Phonon-2.5   (revision 2af4bb8ccceb66a8ce06c4081bb968f1802c1e58)
+
+Phonon-2.5
+Copyright 2026 Fermion Research
+Weights licensed under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0):
+    https://creativecommons.org/licenses/by/4.0/
+
+Phonon-2.5 is derived from NVIDIA's Parakeet TDT 0.6B v3 (nvidia/parakeet-tdt-0.6b-v3),
+(c) NVIDIA Corporation, licensed under CC-BY-4.0:
+    https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+Per Fermion Research's NOTICE, its training audio includes CHiME-6 (CC-BY-SA-4.0) and
+SPGISpeech (Kensho's public terms).
+
+Changes made to the weights: none to their values. The `.sphn` containers that
+scripts/fetch-model.sh downloads or builds are a lossless repacking of the upstream
+five-value tensors: SPHN1 re-encodes them with rANS entropy coding, SPHN2 re-lays them out
+as 4 KiB-aligned 2-bit nonzero-value + 1-bit mask planes for streaming. Unpacking either
+yields the upstream values exactly (100% bit-exact), and the tokenizer vocabulary is
+embedded unchanged.
+
+================================================================================
+TOOLS (used only by `scripts/fetch-model.sh --from-upstream`, not part of the engine)
+================================================================================
+
+fermion-research 0.2.15 ... Apache-2.0 ... https://pypi.org/project/fermion-research/
+    Used to unpack the upstream `phonon-2.5.fsq` before `stella-phonon-cli pack`.
+
+================================================================================
+BENCHMARK FIXTURES (fixtures/phonon-40clip/)
+================================================================================
+
+The 40 benchmark clips are excerpts of public speech corpora, each licensed CC-BY-4.0;
+see fixtures/phonon-40clip/SOURCES.md for the list and the attribution.
+
+================================================================================
+RUST DEPENDENCIES
+================================================================================
+
+serde, serde_json ... MIT OR Apache-2.0
+libc ................ MIT OR Apache-2.0 (Unix targets only)

@@ -1,4 +1,4 @@
-//! Standalone CLI for verifying and benchmarking `stella-phonon` on Linux and Windows.
+//! Standalone CLI for transcribing, verifying and benchmarking `stella-phonon` on Linux and Windows.
 
 use std::fs::File;
 use std::io::{BufReader, Read};
@@ -8,6 +8,58 @@ use std::time::Instant;
 use serde::{Deserialize, Serialize};
 use stella_phonon::infer::{Workspace, compute_rel_pos, run_conformer_layer, run_encoder, run_subsampling, run_tdt_decode};
 use stella_phonon::PhononEngine;
+
+/// Peak resident memory of this process so far, in MiB.
+/// Linux: `VmHWM` from `/proc/self/status`. Windows: `PeakWorkingSetSize`. Other Unix: `getrusage`.
+fn peak_rss_mib() -> Option<f64> {
+    #[cfg(target_os = "linux")]
+    {
+        let s = std::fs::read_to_string("/proc/self/status").ok()?;
+        let line = s.lines().find(|l| l.starts_with("VmHWM:"))?;
+        let kib: f64 = line.split_whitespace().nth(1)?.parse().ok()?;
+        return Some(kib / 1024.0);
+    }
+    #[cfg(target_os = "windows")]
+    {
+        #[repr(C)]
+        #[allow(non_snake_case)]
+        struct ProcessMemoryCounters {
+            cb: u32,
+            PageFaultCount: u32,
+            PeakWorkingSetSize: usize,
+            WorkingSetSize: usize,
+            QuotaPeakPagedPoolUsage: usize,
+            QuotaPagedPoolUsage: usize,
+            QuotaPeakNonPagedPoolUsage: usize,
+            QuotaNonPagedPoolUsage: usize,
+            PagefileUsage: usize,
+            PeakPagefileUsage: usize,
+        }
+        unsafe extern "system" {
+            fn GetCurrentProcess() -> *mut core::ffi::c_void;
+            fn K32GetProcessMemoryInfo(process: *mut core::ffi::c_void, counters: *mut ProcessMemoryCounters, cb: u32) -> i32;
+        }
+        let mut c: ProcessMemoryCounters = unsafe { std::mem::zeroed() };
+        c.cb = std::mem::size_of::<ProcessMemoryCounters>() as u32;
+        let ok = unsafe { K32GetProcessMemoryInfo(GetCurrentProcess(), &mut c, c.cb) };
+        if ok == 0 {
+            return None;
+        }
+        return Some(c.PeakWorkingSetSize as f64 / (1024.0 * 1024.0));
+    }
+    #[cfg(all(unix, not(target_os = "linux")))]
+    {
+        let mut ru: libc::rusage = unsafe { std::mem::zeroed() };
+        if unsafe { libc::getrusage(libc::RUSAGE_SELF, &mut ru) } != 0 {
+            return None;
+        }
+        // macOS reports bytes, the BSDs KiB.
+        let v = ru.ru_maxrss as f64;
+        return Some(if cfg!(target_os = "macos") { v / (1024.0 * 1024.0) } else { v / 1024.0 });
+    }
+    #[allow(unreachable_code)]
+    None
+}
 
 fn read_wav_16k_f32(path: &Path) -> Result<Vec<f32>, String> {
     let f = File::open(path).map_err(|e| format!("open {}: {e}", path.display()))?;
@@ -114,6 +166,8 @@ struct BenchReport {
     rtfx: f64,
     median_ms: f64,
     p90_ms: f64,
+    /// Process peak resident memory (Linux VmHWM / Windows peak working set), MiB.
+    peak_rss_mib: Option<f64>,
     rows: Vec<BenchRow>,
 }
 
@@ -211,6 +265,9 @@ fn main() {
             let dt = ts.elapsed().as_secs_f64() * 1000.0;
             println!("{}", tr.text);
             eprintln!("[stella-phonon] {:.2}s audio -> {:.1} ms ({:.1}x)", wave.len() as f64 / 16000.0, dt, (wave.len() as f64 / 16000.0) / (dt / 1000.0));
+            if let Some(rss) = peak_rss_mib() {
+                eprintln!("[stella-phonon] peak RSS {rss:.1} MiB");
+            }
         }
         "dump-stages" => {
             let wav_path = PathBuf::from(&args[3]);
@@ -362,6 +419,9 @@ fn main() {
                 "Total audio: {:.2}s | Total decode: {:.3}s | RTFx: {:.1}x | Median: {:.1} ms | P90: {:.1} ms",
                 total_audio, total_decode, rtfx, median_ms, p90_ms
             );
+            if let Some(rss) = peak_rss_mib() {
+                println!("Peak RSS: {rss:.1} MiB");
+            }
             println!(
                 "Stage breakdown: mel={:.1}ms ({:.1}%) | enc={:.1}ms ({:.1}%) | tdt={:.1}ms ({:.1}%)",
                 total_mel,
@@ -387,6 +447,7 @@ fn main() {
                     rtfx,
                     median_ms,
                     p90_ms,
+                    peak_rss_mib: peak_rss_mib(),
                     rows,
                 };
                 std::fs::write(out, serde_json::to_string_pretty(&report).unwrap()).expect("write json");
@@ -519,6 +580,9 @@ fn main() {
                     String::new()
                 }
             );
+            if let Some(rss) = peak_rss_mib() {
+                println!("Peak RSS: {rss:.1} MiB | cold load: {load_s:.3}s");
+            }
             if !keyup_natural.is_empty() {
                 keyup_natural.sort_by(|a, b| a.partial_cmp(b).unwrap());
                 println!(
@@ -548,6 +612,7 @@ fn main() {
                     rtfx: total_audio / total_keyup.max(1e-6),
                     median_ms,
                     p90_ms,
+                    peak_rss_mib: peak_rss_mib(),
                     rows,
                 };
                 std::fs::write(out, serde_json::to_string_pretty(&report).unwrap()).expect("write json");

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "libri_test_clean_00",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_00.wav",
+    "dur_s": 3.5,
+    "ref": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS"
+  },
+  {
+    "id": "libri_test_clean_01",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_01.wav",
+    "dur_s": 14.22,
+    "ref": "THE ENGLISH FORWARDED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS THE FRENCH IN RETURN INVITED THE ENGLISH TO A SUPPER WHICH WAS TO BE GIVEN THE NEXT DAY"
+  },
+  {
+    "id": "libri_test_clean_02",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_02.wav",
+    "dur_s": 5.03,
+    "ref": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY"
+  },
+  {
+    "id": "libri_test_clean_04",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_04.wav",
+    "dur_s": 11.06,
+    "ref": "SHE TAUGHT HER DAUGHTER THEN BY HER OWN AFFECTION FOR IT THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED BEFORE THEM"
+  },
+  {
+    "id": "libri_test_clean_05",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_05.wav",
+    "dur_s": 13.16,
+    "ref": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS"
+  },
+  {
+    "id": "libri_test_clean_06",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_06.wav",
+    "dur_s": 5.85,
+    "ref": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND"
+  },
+  {
+    "id": "libri_test_clean_07",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_07.wav",
+    "dur_s": 3.31,
+    "ref": "YOU WILL BE FRANK WITH ME I ALWAYS AM"
+  },
+  {
+    "id": "libri_test_clean_08",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_08.wav",
+    "dur_s": 4.79,
+    "ref": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT I SUSPECT"
+  },
+  {
+    "id": "libri_test_clean_09",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_09.wav",
+    "dur_s": 7.28,
+    "ref": "IT IS YOU WHO ARE MISTAKEN RAOUL I HAVE READ HIS DISTRESS IN HIS EYES IN HIS EVERY GESTURE AND ACTION THE WHOLE DAY"
+  },
+  {
+    "id": "libri_test_clean_10",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_10.wav",
+    "dur_s": 3.04,
+    "ref": "I CAN PERCEIVE LOVE CLEARLY ENOUGH"
+  },
+  {
+    "id": "libri_test_clean_11",
+    "lang": "en",
+    "split": "test.clean",
+    "path": "libri_test_clean_11.wav",
+    "dur_s": 3.19,
+    "ref": "I AM CONVINCED OF WHAT I SAY SAID THE COUNT"
+  },
+  {
+    "id": "libri_test_other_00",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_00.wav",
+    "dur_s": 2.1,
+    "ref": "I AM FROM THE CUTTER LYING OFF THE COAST"
+  },
+  {
+    "id": "libri_test_other_01",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_01.wav",
+    "dur_s": 2.51,
+    "ref": "DON'T CRY HE SAID I WAS OBLIGED TO COME"
+  },
+  {
+    "id": "libri_test_other_02",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_02.wav",
+    "dur_s": 5.02,
+    "ref": "AND AND YOU HAVE NOT FOUND OUT ANYTHING CAME IN QUICK FRIGHTENED TONES"
+  },
+  {
+    "id": "libri_test_other_03",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_03.wav",
+    "dur_s": 3.83,
+    "ref": "I WISH YOU WOULD BELIEVE ME THAT I AM IN AS GREAT TROUBLE ABOUT IT AS YOU ARE"
+  },
+  {
+    "id": "libri_test_other_04",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_04.wav",
+    "dur_s": 3.6,
+    "ref": "THAT MY FATHER SIR RISDON GRAEME HAS SMUGGLED GOODS HERE"
+  },
+  {
+    "id": "libri_test_other_05",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_05.wav",
+    "dur_s": 3.42,
+    "ref": "HE COULD NOT HELP IT HE HATES THE SMUGGLERS YOU SHALL NOT TELL"
+  },
+  {
+    "id": "libri_test_other_06",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_06.wav",
+    "dur_s": 3.72,
+    "ref": "PRAY PRAY SAY YOU WILL NOT ARCHY WAS SILENT"
+  },
+  {
+    "id": "libri_test_other_07",
+    "lang": "en",
+    "split": "test.other",
+    "path": "libri_test_other_07.wav",
+    "dur_s": 7.69,
+    "ref": "THEN AS ARCHY STOOD IN THE DARK LITERALLY AGHAST WITH ASTONISHMENT HE HEARD THE FAINT RUSTLING ONCE MORE AND AGAIN ALL WAS SILENT"
+  },
+  {
+    "id": "fleurs_nl_00",
+    "lang": "nl",
+    "split": "fleurs_nl",
+    "path": "fleurs_nl_00.wav",
+    "dur_s": 6.48,
+    "ref": "Volgens Angel (2006) kunnen organisaties beter presteren met een aanpak op basis van het continuümmodel."
+  },
+  {
+    "id": "fleurs_nl_01",
+    "lang": "nl",
+    "split": "fleurs_nl",
+    "path": "fleurs_nl_01.wav",
+    "dur_s": 4.38,
+    "ref": "Varkens dragen de ziekte bij zich en dragen het via muggen over op mensen."
+  },
+  {
+    "id": "fleurs_nl_02",
+    "lang": "nl",
+    "split": "fleurs_nl",
+    "path": "fleurs_nl_02.wav",
+    "dur_s": 9.66,
+    "ref": "Bij een verkeersstroom wordt gekeken naar de bewegingen van individuele bestuurders en voertuigen tussen twee punten en de interacties die plaatsvinden tussen de individuen."
+  },
+  {
+    "id": "noisy_10db_00",
+    "lang": "en",
+    "split": "noisy_10db",
+    "path": "noisy_10db_00.wav",
+    "dur_s": 3.5,
+    "ref": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS"
+  },
+  {
+    "id": "noisy_10db_01",
+    "lang": "en",
+    "split": "noisy_10db",
+    "path": "noisy_10db_01.wav",
+    "dur_s": 14.22,
+    "ref": "THE ENGLISH FORWARDED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS THE FRENCH IN RETURN INVITED THE ENGLISH TO A SUPPER WHICH WAS TO BE GIVEN THE NEXT DAY"
+  },
+  {
+    "id": "noisy_10db_02",
+    "lang": "en",
+    "split": "noisy_10db",
+    "path": "noisy_10db_02.wav",
+    "dur_s": 5.03,
+    "ref": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY"
+  },
+  {
+    "id": "noisy_5db_03",
+    "lang": "en",
+    "split": "noisy_5db",
+    "path": "noisy_5db_03.wav",
+    "dur_s": 11.06,
+    "ref": "SHE TAUGHT HER DAUGHTER THEN BY HER OWN AFFECTION FOR IT THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED BEFORE THEM"
+  },
+  {
+    "id": "noisy_5db_04",
+    "lang": "en",
+    "split": "noisy_5db",
+    "path": "noisy_5db_04.wav",
+    "dur_s": 13.16,
+    "ref": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS"
+  },
+  {
+    "id": "noisy_5db_05",
+    "lang": "en",
+    "split": "noisy_5db",
+    "path": "noisy_5db_05.wav",
+    "dur_s": 5.85,
+    "ref": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND"
+  },
+  {
+    "id": "mls_es_05",
+    "lang": "es",
+    "split": "mls_es",
+    "path": "mls_es_05.wav",
+    "dur_s": 14.96,
+    "ref": "como todas las penas aunque tantas son una sola pena una sola infinita soberana la pena de vivir llevando al todo temblando ante la nada"
+  },
+  {
+    "id": "mls_fr_02",
+    "lang": "fr",
+    "split": "mls_fr",
+    "path": "mls_fr_02.wav",
+    "dur_s": 12.66,
+    "ref": "la nuit suivante appela sa soeur quand il en fut temps si vous ne dormez pas ma soeur lui dit-elle je vous prie en attendant le jour qui paraîtra bientôt de continuer le conte du pêcheur"
+  },
+  {
+    "id": "mls_fr_03",
+    "lang": "fr",
+    "split": "mls_fr",
+    "path": "mls_fr_03.wav",
+    "dur_s": 10.67,
+    "ref": "à l'aspect d'un monstre d'une grandeur si démesurée le pêcheur voulut prendre la fuite mais il se trouva si troublé et si effrayé qu'il ne put marcher salomon"
+  },
+  {
+    "id": "mls_fr_05",
+    "lang": "fr",
+    "split": "mls_fr",
+    "path": "mls_fr_05.wav",
+    "dur_s": 13.59,
+    "ref": "s'écria d'abord le génie salomon grand prophète de dieu pardon pardon jamais je ne m'opposerai à vos volontés j'obéirai à tous vos commandements scheherazade apercevant le jour interrompit là son conte"
+  },
+  {
+    "id": "mls_de_01",
+    "lang": "de",
+    "split": "mls_de",
+    "path": "mls_de_01.wav",
+    "dur_s": 14.35,
+    "ref": "also bei ihren technischen kenntnissen und ihrer erfindungsgabe auf diesem gebiet glaubt der lord keinen besseren ingenieur und kapitän für sein weltschiff finden zu können als sie"
+  },
+  {
+    "id": "mls_de_03",
+    "lang": "de",
+    "split": "mls_de",
+    "path": "mls_de_03.wav",
+    "dur_s": 10.65,
+    "ref": "freut mich freut mich eine edle treue seele und ein gelungener mensch er befindet sich also immer noch in des lords diensten"
+  },
+  {
+    "id": "mls_de_05",
+    "lang": "de",
+    "split": "mls_de",
+    "path": "mls_de_05.wav",
+    "dur_s": 10.62,
+    "ref": "ha das gibt eine reise das ist noch nie dagewesen außer in der phantasie kühner schriftsteller da muss ich mit"
+  },
+  {
+    "id": "mls_it_02",
+    "lang": "it",
+    "split": "mls_it",
+    "path": "mls_it_02.wav",
+    "dur_s": 12.01,
+    "ref": "ma bensì si sforzeremo in quanto per noi si potrà di farvi quelle provisioni che possibili saranno a riaver la sanità e riavuta conservarla"
+  },
+  {
+    "id": "mls_pl_03",
+    "lang": "pl",
+    "split": "mls_pl",
+    "path": "mls_pl_03.wav",
+    "dur_s": 10,
+    "ref": "owego dnia był ciężki dzień zimowy i od rana już sypał się miękki puch zmierzchu matka miała migrenę i leżała na sofie samotnie w salonie"
+  },
+  {
+    "id": "mls_pl_04",
+    "lang": "pl",
+    "split": "mls_pl",
+    "path": "mls_pl_04.wav",
+    "dur_s": 12.53,
+    "ref": "weszli zdyszani do sieni zaciskając z wysiłkiem drzwi za sobą przez chwilę musieli wesprzeć się o odrzwia tak silnie szturmował wicher do bramy wreszcie zasunęli rygiel i wiatr pognał dalej"
+  },
+  {
+    "id": "mls_pl_05",
+    "lang": "pl",
+    "split": "mls_pl",
+    "path": "mls_pl_05.wav",
+    "dur_s": 11.88,
+    "ref": "ale w dniach upadku w godzinach niskiej pokusy zdarzało się że ten lub ów z mieszkańców miasta zabłąkiwał się na wpół przypadkiem w tę wątpliwą dzielnicę"
+  },
+  {
+    "id": "mls_pt_02",
+    "lang": "pt",
+    "split": "mls_pt",
+    "path": "mls_pt_02.wav",
+    "dur_s": 12.46,
+    "ref": "viviam unidos em uma só comunhão de desânimo e de espanto na casinha feita de madeira tosca com teto de telhas de pau incendiada pelo sol nos dias quentes"
+  }
+]
