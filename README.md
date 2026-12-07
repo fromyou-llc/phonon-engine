@@ -28,10 +28,11 @@ Model `phonon-2.5-v2.sphn` (SHA-256 `07f59019…a7955`), `--threads 8`, each run
 | Median clip decode | 51–65 ms | — |
 | Key-up to text, median / p90 | — | **0.1 ms** / 55–117 ms |
 | Peak RSS | 82–86 MiB | **68–72 MiB** |
-| Model load | 0.030–0.034 s | 0.030–0.041 s |
+| Model load | 0.030–0.041 s | 0.030–0.041 s |
 | WER, all 40 / English 25 | 3.144% / 1.778% | 3.265% / 2.000% |
 
-Batch transcripts are identical on every run. Fast (unpaced) streaming of four 19–49 s
+Batch transcripts are identical on every run. Re-checked 2026-12-06 at the published revision:
+135.0×, median clip 55.9 ms, peak RSS 85.4 MiB, load 0.041 s, all 40 transcripts unchanged. Fast (unpaced) streaming of four 19–49 s
 multi-sentence dictations: key-up 46–76 ms.
 
 Notes
@@ -140,7 +141,10 @@ it keeps all layers resident instead (~186 MiB RSS, no per-utterance I/O).
 
 ## Licence
 
-Not chosen yet: there is no `LICENSE` file, so no licence is granted for the engine code until one is added.
+The engine code is licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT](LICENSE-MIT), at your option. Unless you state otherwise, any contribution you submit for inclusion
+is dual-licensed the same way, without additional terms.
+
 The model weights are CC-BY-4.0 from Fermion Research and NVIDIA and are not in this repository; see
 [NOTICE](NOTICE) for attribution and [fixtures/phonon-40clip/SOURCES.md](fixtures/phonon-40clip/SOURCES.md) for the
 benchmark audio.

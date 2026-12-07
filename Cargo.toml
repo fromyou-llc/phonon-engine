@@ -8,7 +8,8 @@ readme = "README.md"
 keywords = ["speech-recognition", "asr", "parakeet", "simd", "dictation"]
 categories = ["multimedia::audio", "science"]
 publish = false
-# License: not chosen yet (see README, "Licence").
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/fromyou-llc/phonon-engine"
 
 [lib]
 name = "stella_phonon"

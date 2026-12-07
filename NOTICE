@@ -1,8 +1,9 @@
 phonon-engine (stella-phonon)
 Copyright 2026 FROMYOU, LLC
 
-The engine source code in this repository was written by FROMYOU, LLC. Its licence has not
-been chosen yet; see README.md, "Licence".
+The engine source code in this repository was written by FROMYOU, LLC and is licensed under
+either of the Apache License, Version 2.0 (LICENSE-APACHE) or the MIT licence (LICENSE-MIT),
+at your option.
 
 ================================================================================
 MODEL: Phonon-2.5 (not included in this repository)
